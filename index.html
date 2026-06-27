@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI-Powered Content Manager</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>🤖 AI-Powered Content Manager</h1>
+
+    <input type="text" id="topic" placeholder="Enter Content Topic">
+
+    <textarea id="content" rows="10" placeholder="Generated content will appear here..."></textarea>
+
+    <div class="buttons">
+        <button onclick="generateContent()">Generate Content</button>
+        <button onclick="generateSummary()">Generate Summary</button>
+        <button onclick="generateHashtags()">Generate Hashtags</button>
+        <button onclick="clearContent()">Clear</button>
+    </div>
+
+    <h3>Summary</h3>
+    <p id="summary"></p>
+
+    <h3>Hashtags</h3>
+    <p id="hashtags"></p>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
